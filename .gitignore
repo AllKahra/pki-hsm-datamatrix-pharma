@@ -1,0 +1,27 @@
+# Ambiente local
+.env
+.venv/
+
+# Artefatos gerados pela PoC
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários e logs
+*.log
+*.tmp
+*.bak
+
+# Pacotes e arquivos compactados
+*.zip
+*.tar
+*.tar.gz
